@@ -1,0 +1,257 @@
+
+body{
+    background-color: #f7f2e9;
+}
+
+.announcement-bar {
+    width: 100%;
+    height: 28px;
+    background-color: #481a2b;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 11px;
+    letter-spacing: 0.3px;
+    font-weight: normal;
+
+    border-radius: 18px 18px 0 0;
+}
+header {
+    background-color: #f7f2e9;
+    width: 100%;
+    height: 77px;
+    text-align: center;
+    
+    box-sizing: border-box;
+    border-radius: 8px 8px 0 0;
+}
+header hr{
+    border-top: 1px solid #B99A70;
+    margin: 15px 30px;
+     width: 90%;
+}
+header nav {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    padding :20px;
+    
+
+}
+header nav a {
+    text-decoration: none;
+    color: #442333;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header nav a:hover {
+    color: #a17b68;
+}
+
+.site-logo {
+    text-align: center;
+    padding: 10px 0 20px;       /* space between the logo and the content below */
+}
+
+.site-logo img {
+    width: 100%;
+    max-width: 420px;           /* make this smaller or bigger to change the logo size */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* smaller on phones */
+@media (max-width: 600px) {
+    .site-logo img {
+        max-width: 260px;
+    }
+}
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+} 
+.upper {
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    width: 100%;
+    min-height: 480px;
+    background-color: #EBDDD9;
+    
+}
+
+
+.acce-text {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px;
+    color: #442333;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.acce-text .season {
+    font-size: 12px;
+    margin-bottom: 12px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.acce-text h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+
+.hero-text h2 {
+    font-size: 15px;
+    font-weight: normal;
+    font-family: Arial, sans-serif;
+}
+
+
+.hero-image {
+    width: 45%;
+    height: 700px;
+    overflow: hidden;
+}
+
+ .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top-center;
+    display: block;
+} 
+ 
+
+.contact-form button {
+    width: 100%;
+    background-color: #481C2C;
+    color: white;
+    padding: 15px;
+    border: none;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#button {
+    background-color: #481C2C;
+    color: white;
+    border: #481C2C;
+    padding :5px;
+
+}
+.categories h2{
+    color: #442333;
+    text-align: center;
+}
+/* Table */
+.categories table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 10px 10px;
+    table-layout: fixed;
+}
+
+/* Table cells */
+.categories td {
+    width: 33.33%;
+    vertical-align: top;
+    font-size: 18px;
+    color: #4b1e2b;
+    text-align: center;
+}
+
+/* Product images */
+.categories td img {
+    width: 100%;
+    max-width: 250px;         /* make this smaller or bigger to change the size */
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 17px;
+    display: block;
+    margin: 0 auto;           /* keeps the image centered above its name */
+}
+/* Product names */
+.categories td strong {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 9px;
+    margin-bottom: 3px;
+    text-align: center;
+    color: #442333 ;
+}
+
+#information{
+    background-color: #EBDDD9;
+    text-align:center;
+    padding: 30px 8% 35px;
+    color: #442333 ;
+    
+}
+
+ #information h2{
+    font-size: 36px;
+    margin-top: 15px;
+    margin-bottom: 7px; 
+} 
+#information hr {
+    border: none;
+    border-top: 2px solid #B99A70;
+    margin: 25px 0 35px;
+}
+#col-info{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    max-width: 1100px; 
+     margin: auto;
+    justify-items: center;
+    align-items: start; 
+}
+
+.info ul{
+    text-align:left;
+    list-style:none;
+    padding:0;
+}
+
+.info img{
+    
+    width: 27px;
+    height: 27px;
+    margin: 0 6px;
+    display: inline-block;
+}
+
+footer {
+    background-color: #4b1e2b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 0 0 5px 5px;
+    width: 100%;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+

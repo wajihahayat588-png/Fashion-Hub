@@ -1,0 +1,203 @@
+/* ---------- VESTORA style.css ---------- */
+
+:root {
+  --bg: #ffffff;
+  --ink: #1d1a17;
+  --muted: #6b6b6b;
+  --line: #e6e6e6;
+  --accent: #8a6a3b;
+  --card: #f3f3f3;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ---------- Header ---------- */
+
+header {
+  padding: 28px 6vw 0;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Logo: V E S T O R A */
+header > div {
+  font-size: 2rem;
+  letter-spacing: 0.5em;
+  padding-left: 0.5em; /* keeps spaced letters visually centered */
+}
+
+/* Tagline under the logo */
+header > div::after {
+  content: "WEAR YOUR IDENTITY";
+  display: block;
+  margin-top: 4px;
+  font-size: 0.72rem;
+  letter-spacing: 0.35em;
+  color: var(--muted);
+}
+
+/* ---------- Navigation ---------- */
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 32px;
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+nav a {
+  padding-bottom: 3px;
+  border-bottom: 1px solid transparent;
+}
+
+nav a:hover {
+  border-color: var(--ink);
+}
+
+/* ---------- Hero ---------- */
+
+main {
+  text-align: center;
+}
+
+main > img {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  background: var(--card);
+}
+
+/* Small label: WINTER / 2026 */
+main > p:first-of-type {
+  margin-top: 60px;
+  font-family: Arial, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.3em;
+  color: var(--accent);
+}
+
+h1 {
+  font-size: clamp(2.8rem, 8vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 14px 6vw 8px;
+}
+
+h2 {
+  font-size: 1.3rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--muted);
+  margin: 0 6vw 60px;
+}
+
+/* ---------- Product grid (table) ---------- */
+
+table {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 6vw;
+  border-collapse: separate;
+  border-spacing: 28px;
+  table-layout: fixed;
+}
+
+td {
+  vertical-align: top;
+  text-align: left;
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+}
+
+td img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: var(--card);
+  margin-bottom: 14px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+td strong {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--ink);
+  letter-spacing: 0;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+  margin-top: 80px;
+  padding: 26px 6vw;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+footer::after {
+  content: "\00A9  2026 VESTORA. All rights reserved.";
+  display: block;
+  margin-top: 6px;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 700px) {
+  table,
+  tbody,
+  tr,
+  td {
+    display: block;
+    width: 100%;
+  }
+
+  table {
+    border-spacing: 0;
+    padding: 0 6vw;
+  }
+
+  td {
+    margin-bottom: 28px;
+  }
+
+  header > div {
+    font-size: 1.5rem;
+  }
+}

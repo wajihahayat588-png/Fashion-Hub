@@ -1,0 +1,310 @@
+
+
+/* GENERAL PAGE STYLING */
+
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f7f2e9;
+    font-family: Arial, sans-serif;
+    color: #442333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+
+
+/* HEADER */
+
+
+header {
+    background-color: #f7f2e9;
+    width: 100%;
+    min-height: 77px;
+    text-align: center;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    border-radius: 8px 8px 0 0;
+}
+
+
+/* VESTORA Brand Name */
+
+header div {
+    font-size: 26px;
+    font-weight: bold;
+    font-family: "Times New Roman", serif;
+    letter-spacing: 6px;
+    color: #442333;
+    margin-bottom: 15px;
+}
+
+
+
+/* NAVIGATION BAR*/
+
+
+header nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #442333;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #a17b68;
+}
+
+
+
+/* CONTACT PAGE BANNER*/
+.page-banner {
+    background-color:  #481C2C;
+    width: 100%;
+    text-align: center;
+    padding: 5px 5px;
+    margin-top: 10px;
+}
+
+.page-banner h1 {
+ font-family: "Times New Roman", serif;
+    color: #F7F2E9;
+    
+}
+
+.page-banner h4 {
+    font-family: Arial, sans-serif;
+     font-family: "Times New Roman", serif;
+    font-size: 18px;
+    color: #F7F2E9;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+
+
+/* TWO-COLUMN CONTACT LAYOUT*/
+
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+    max-width: 1150px;
+    margin: 50px auto;
+    padding: 0 30px;
+}
+
+
+
+/* LEFT SIDE: CONTACT DETAILS*/
+
+.contact-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-info h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 32px;
+    color: #442333;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.contact-info p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #241d1d;
+    line-height: 1.6;
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+
+/*Contact Icons*/
+
+.contact-icon {
+    display: inline-block;
+    width: 30px;
+    font-size: 22px;
+    color: #4b1e2b;
+}
+
+
+/*Horizontal Divider*/
+
+.contact-info hr {
+    border: none;
+    border-top: 1px solid #d8c6bd;
+    margin: 35px 0;
+}
+
+
+/*Business Hours*/
+
+.contact-info h3 {
+    font-family: "Times New Roman", serif;
+    font-size: 24px;
+    color: #442333;
+    margin-bottom: 10px;
+}
+
+
+
+/* RIGHT SIDE: CONTACT FORM*/
+
+
+.contact-form {
+    flex: 1.2;
+    min-width: 0;
+}
+
+.contact-form h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 32px;
+    color: #442333;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+
+/*Form Labels*/
+
+.contact-form label {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #241d1d;
+    margin-bottom: 8px;
+}
+
+
+/*Input Fields*/
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    background-color: white;
+    border: 1px solid #d8c6bd;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    color: #241d1d;
+}
+
+
+/* Input Focus Effect */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 1px solid #4b1e2b;
+    border-color: #4b1e2b;
+}
+
+
+/* Message Box */
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+
+
+/* SEND MESSAGE BUTTON*/
+
+
+.contact-form button {
+    width: 100%;
+    background-color: #481C2C;
+    color: white;
+    padding: 15px;
+    border: none;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* FOOTER*/
+
+
+footer {
+    background-color: #481C2C;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 0 0 5px 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 0;
+    font-family:  "Times New Roman", serif;
+}
+
+
+
+/* RESPONSIVE DESIGN*/
+
+
+@media (max-width: 768px) {
+
+    header nav {
+        gap: 15px;
+    }
+
+    header nav a {
+        font-size: 12px;
+    }
+
+    .page-banner h1 {
+        font-size: 35px;
+    }
+
+    .page-banner p {
+        font-size: 16px;
+    }
+
+    .contact {
+        flex-direction: column;
+        gap: 35px;
+        margin: 30px auto;
+        padding: 0 25px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-info h2,
+    .contact-form h2 {
+        font-size: 28px;
+    }
+}
