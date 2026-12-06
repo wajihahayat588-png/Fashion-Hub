@@ -60,3 +60,24 @@ VESTORA – A collaborative fashion website developed using HTML and CSS, featur
 - Brand Information: Includes dedicated About and Contact pages to present the brand identity and provide customer communication options.
 
 - Technologies Used: Developed using HTML5 and CSS3, with GitHub for version control and GitHub Pages for website hosting.
+
+## Built With
+
+- **HTML5**: page structure
+- **CSS3**: styling and responsive layout
+
+## Project Structure
+
+```
+Fashion-Hub/
+├── index.html
+├── css/
+├── js/
+├── images/
+├── LICENSE
+└── README.md
+
+## Group Members
+1. Sulaiman Saeed(26F-0720)
+2. Ayesha (26F-0721)
+3. Wajiha hayat (26F-0730)  
